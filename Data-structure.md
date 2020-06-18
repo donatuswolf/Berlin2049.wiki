@@ -14,9 +14,9 @@ photo file needs to be at ./assets/photos in *jpg
 `y`: Longitude coordinate in a decimal number
 
 `type`: there are three types right now: `location`, `city`, `event`
-types define the colors of the dots. the default should be `location`
+types define the colors of the dots (default: `location`)
 
-`mode`: should the dot be on `light` mode or `dark` mode? the default should be `light` mode
+`mode`: should the dot be on `light` mode or `dark` mode? (default: `light`)
 
 `author`: Who created the element
 [fist name] [last name]
