@@ -1,7 +1,7 @@
 All data is stored in the file [`places.json`](https://github.com/donatuswolf/Berlin2049/blob/master/places.json)
 
 `id`: the exact name of the photo file in [camelCase](https://en.wikipedia.org/wiki/Camel_case)
-photo file needs to be at ./assets/photos in *jpg (600 x 400px)
+photo file needs to be at ./assets/photos in *jpg
 
 `label`: the description of the audio which will be displayed on the photo
 
