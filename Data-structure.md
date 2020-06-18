@@ -7,7 +7,7 @@ photo file needs to be at ./assets/photos in *jpg
 
 `link`: the link, which opens when double-clicking a dot
 
-`size`: the size of a dot on a scale from 0 to 1
+`size`: the size of a dot on a scale from 0 to 1 (default: `0.5`)
 
 `x`: Latitude coordinate in a decimal number
 
@@ -16,7 +16,7 @@ photo file needs to be at ./assets/photos in *jpg
 `type`: there are three types right now: `location`, `city`, `event`
 types define the colors of the dots. the default should be `location`
 
-`mode`: should the dot be on light mode or dark mode? the default should be light mode
+`mode`: should the dot be on `light` mode or `dark` mode? the default should be `light` mode
 
 `author`: Who created the element
 [fist name] [last name]
