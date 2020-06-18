@@ -16,9 +16,9 @@ photo file needs to be at ./assets/photos in *jpg (600 x 400px)
 `type`: there are three types right now: `location`, `city`, `event`
 types define the colors of the dots. the default should be `location`
 
-mode: should the dot be on light mode or dark mode? the default should be light mode
+`mode`: should the dot be on light mode or dark mode? the default should be light mode
 
-author: Who created the element
+`author`: Who created the element
 [fist name] [last name]
 
 ***
@@ -28,12 +28,11 @@ Example:
     {
         "id": "tempelhof",
         "label": "Tempelhofer Wald",
-        "googlemaps": "",
+        "link": "",
         "vol": 0.5,
-        "db": 0.7,
         "x": 52.473362,
         "y": 13.403670,
         "type": "location",
-        "time": "day",
+        "mode": "light",
         "author": "Donatus Wolf"
     }
