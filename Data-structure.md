@@ -28,7 +28,7 @@ Example:
     {
         "id": "tempelhof",
         "label": "Tempelhofer Wald",
-        "link": "",
+        "link": "https://design.fh-potsdam.de",
         "size": 0.5,
         "x": 52.473362,
         "y": 13.403670,
