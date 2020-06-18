@@ -29,7 +29,7 @@ Example:
         "id": "tempelhof",
         "label": "Tempelhofer Wald",
         "link": "",
-        "vol": 0.5,
+        "size": 0.5,
         "x": 52.473362,
         "y": 13.403670,
         "type": "location",
